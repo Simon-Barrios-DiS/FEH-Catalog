@@ -1,6 +1,6 @@
 {
- "version": "4649c3d2fa9dcfda",
- "generatedAt": "2026-11-07",
+ "version": "fdc0e19ad808663c",
+ "generatedAt": "2026-12-12",
  "source": "https://feheroes.fandom.com/wiki/List_of_Heroes",
  "bannerSource": "https://feheroes.fandom.com/wiki/List_of_Special_Heroes_by_theme",
  "originSources": [
@@ -755,6 +755,27 @@
    "bannerType": "Desierto",
    "releaseDate": "2024-01-19",
    "gameVersion": "8.1",
+   "revival": false
+  },
+  {
+   "id": 7549995176874435002,
+   "page": "Alvíg: Past-Trekker",
+   "name": "Alvíg",
+   "title": "Past-Trekker",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d0/Alvig_Past-Trekker_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261127060909",
+   "movement": "CAVALRY",
+   "weaponColor": "RED",
+   "weaponType": "TOME",
+   "originGames": [
+    "HEROES"
+   ],
+   "gameSort": 0,
+   "unitTypes": [
+    "ATTUNED"
+   ],
+   "bannerType": "New Heroes",
+   "releaseDate": "2026-11-27",
+   "gameVersion": "10.11",
    "revival": false
   },
   {
@@ -2774,6 +2795,27 @@
    "bannerType": "Navidad",
    "releaseDate": "2022-12-16",
    "gameVersion": "7.0",
+   "revival": false
+  },
+  {
+   "id": 5724089347407541753,
+   "page": "Buccar: Demon Bear",
+   "name": "Buccar",
+   "title": "Demon Bear",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/89/Buccar_Demon_Bear_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261207163426",
+   "movement": "INFANTRY",
+   "weaponColor": "GREEN",
+   "weaponType": "AXE",
+   "originGames": [
+    "FORTUNES_WEAVE"
+   ],
+   "gameSort": 16,
+   "unitTypes": [
+    "GHB"
+   ],
+   "bannerType": null,
+   "releaseDate": "2026-12-09",
+   "gameVersion": "11.0",
    "revival": false
   },
   {
@@ -6108,6 +6150,29 @@
    "revival": false
   },
   {
+   "id": 4257177423999229959,
+   "page": "Dimitri: Echoing Roar",
+   "name": "Dimitri",
+   "title": "Echoing Roar",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/66/Dimitri_Echoing_Roar_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261127061019",
+   "movement": "INFANTRY",
+   "weaponColor": "GREEN",
+   "weaponType": "BEAST",
+   "originGames": [
+    "THREE_HOUSES",
+    "SHADOWS"
+   ],
+   "gameSort": 12,
+   "unitTypes": [
+    "LEGENDARY",
+    "BRAVE"
+   ],
+   "bannerType": "Legendary",
+   "releaseDate": "2026-11-27",
+   "gameVersion": "10.11",
+   "revival": false
+  },
+  {
    "id": 7949205145136427874,
    "page": "Dimitri: King of Faerghus",
    "name": "Dimitri",
@@ -6788,6 +6853,29 @@
    "bannerType": "Niños",
    "releaseDate": "2026-04-07",
    "gameVersion": "10.4",
+   "revival": false
+  },
+  {
+   "id": 82440088170475935,
+   "page": "Edelgard: Sharpest Claws",
+   "name": "Edelgard",
+   "title": "Sharpest Claws",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/29/Edelgard_Sharpest_Claws_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261127060944",
+   "movement": "ARMORED",
+   "weaponColor": "BLUE",
+   "weaponType": "BEAST",
+   "originGames": [
+    "THREE_HOUSES",
+    "SHADOWS"
+   ],
+   "gameSort": 12,
+   "unitTypes": [
+    "LEGENDARY",
+    "BRAVE"
+   ],
+   "bannerType": "Legendary",
+   "releaseDate": "2026-11-27",
+   "gameVersion": "10.11",
    "revival": false
   },
   {
@@ -8896,6 +8984,27 @@
    "bannerType": null,
    "releaseDate": "2021-06-09",
    "gameVersion": "5.6",
+   "revival": false
+  },
+  {
+   "id": 8882512392050444768,
+   "page": "Fimbulvetr: The Bitter End",
+   "name": "Fimbulvetr",
+   "title": "The Bitter End",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/18/Fimbulvetr_The_Bitter_End_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261116043349",
+   "movement": "INFANTRY",
+   "weaponColor": "COLORLESS",
+   "weaponType": "TOME",
+   "originGames": [
+    "HEROES"
+   ],
+   "gameSort": 0,
+   "unitTypes": [
+    "MYTHIC"
+   ],
+   "bannerType": "Mythic",
+   "releaseDate": "2026-11-16",
+   "gameVersion": "10.11",
    "revival": false
   },
   {
@@ -18040,6 +18149,27 @@
    "revival": false
   },
   {
+   "id": 6613864665696981840,
+   "page": "Líf: Deadly Miracle",
+   "name": "Líf",
+   "title": "Deadly Miracle",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/cf/Lif_Deadly_Miracle_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261116043344",
+   "movement": "CAVALRY",
+   "weaponColor": "GREEN",
+   "weaponType": "AXE",
+   "originGames": [
+    "HEROES"
+   ],
+   "gameSort": 0,
+   "unitTypes": [
+    "CHOSEN"
+   ],
+   "bannerType": "New Heroes",
+   "releaseDate": "2026-11-16",
+   "gameVersion": "10.11",
+   "revival": false
+  },
+  {
    "id": 4463650933878611476,
    "page": "Líf: Lethal Swordsman",
    "name": "Líf",
@@ -20085,6 +20215,27 @@
    "revival": true
   },
   {
+   "id": 1843355418011694229,
+   "page": "Mu: Young Seeker",
+   "name": "Mu",
+   "title": "Young Seeker",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/df/Mu_Young_Seeker_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261207163536",
+   "movement": "INFANTRY",
+   "weaponColor": "GREEN",
+   "weaponType": "AXE",
+   "originGames": [
+    "FORTUNES_WEAVE"
+   ],
+   "gameSort": 16,
+   "unitTypes": [
+    "REGULAR_5"
+   ],
+   "bannerType": "New Heroes",
+   "releaseDate": "2026-12-08",
+   "gameVersion": "11.0",
+   "revival": false
+  },
+  {
    "id": 1435074280708763652,
    "page": "Muarim: Raw Instinct",
    "name": "Muarim",
@@ -22100,6 +22251,27 @@
    "releaseDate": "2018-04-11",
    "gameVersion": "2.4",
    "revival": true
+  },
+  {
+   "id": 8983315572185774753,
+   "page": "Olympia: Bluest of Roses",
+   "name": "Olympia",
+   "title": "Bluest of Roses",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/98/Olympia_Bluest_of_Roses_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261207163611",
+   "movement": "INFANTRY",
+   "weaponColor": "COLORLESS",
+   "weaponType": "TOME",
+   "originGames": [
+    "FORTUNES_WEAVE"
+   ],
+   "gameSort": 16,
+   "unitTypes": [
+    "ATTUNED"
+   ],
+   "bannerType": "New Heroes",
+   "releaseDate": "2026-12-08",
+   "gameVersion": "11.0",
+   "revival": false
   },
   {
    "id": 9097415840708851871,
@@ -26625,6 +26797,27 @@
    "revival": true
   },
   {
+   "id": 3016391242030713492,
+   "page": "Sirocco: The Fiery Wind",
+   "name": "Sirocco",
+   "title": "The Fiery Wind",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/26/Sirocco_The_Fiery_Wind_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261207163501",
+   "movement": "INFANTRY",
+   "weaponColor": "BLUE",
+   "weaponType": "TOME",
+   "originGames": [
+    "FORTUNES_WEAVE"
+   ],
+   "gameSort": 16,
+   "unitTypes": [
+    "REARMED"
+   ],
+   "bannerType": "New Heroes",
+   "releaseDate": "2026-12-08",
+   "gameVersion": "11.0",
+   "revival": false
+  },
+  {
    "id": 3300337781139123188,
    "page": "Skrimir: Echoing Howl",
    "name": "Skrimir",
@@ -29199,6 +29392,27 @@
    "releaseDate": "2018-08-21",
    "gameVersion": "2.8",
    "revival": true
+  },
+  {
+   "id": 4441749191812521077,
+   "page": "Veronica: Closing Miracle",
+   "name": "Veronica",
+   "title": "Closing Miracle",
+   "imageUrl": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/6a/Veronica_Closing_Miracle_Face_FC.webp/revision/latest/scale-to-width-down/75?cb=20261207162948",
+   "movement": "CAVALRY",
+   "weaponColor": "BLUE",
+   "weaponType": "TOME",
+   "originGames": [
+    "HEROES"
+   ],
+   "gameSort": 0,
+   "unitTypes": [
+    "CHOSEN"
+   ],
+   "bannerType": "New Heroes",
+   "releaseDate": "2026-12-08",
+   "gameVersion": "11.0",
+   "revival": false
   },
   {
    "id": 6884068474560503275,

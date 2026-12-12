@@ -5,15 +5,15 @@ Aplicación Android en Kotlin para llevar un catálogo personal de héroes de
 solo registra lo que tiene: posesión, copias, si conserva alguna copia, merges,
 favoritos y notas.
 
-La versión actual es **1.1** (base de datos Room versión 7).
+La versión actual es **1.2** (base de datos Room versión 7).
 
 ## Cómo funciona
 
 - El catálogo de héroes es de solo lectura dentro de la app. No hay alta,
   edición ni eliminación libre de héroes.
 - Al abrir la app se importa `app/src/main/assets/heroes.json` en Room. El JSON
-  se genera desde la wiki y contiene **1.432 héroes** (versión de contenido
-  `4649c3d2fa9dcfda`, generada el 2026-11-07).
+  se genera desde la wiki y contiene **1.442 héroes** (versión de contenido
+  `fdc0e19ad808663c`, generada el 2026-12-12).
 - La importación es un *upsert*: si el catálogo cambia, se actualizan los datos
   base; la colección personal no se toca.
 - Los datos personales viven en una tabla separada y solo se crea una fila
@@ -125,17 +125,21 @@ La versión actual es **1.1** (base de datos Room versión 7).
   `Duo Marth & Mythic Elm: Year 35!` recibe `Mythic` como categoría del banner.
 - GHB, Tempest y Story no pertenecen a un banner de invocación y quedan sin
   origen (`No aplica`).
-- Resultado actual: 550 seasonal; 620 `New Heroes`; 59 `Legendary`; 52
-  `Mythic`; 14 `Emblem`; 133 sin origen (115 GHB, 15 Tempest y 3 Story).
+- Resultado actual: 554 seasonal; 626 `New Heroes`; 61 `Legendary`; 53
+  `Mythic`; 14 `Emblem`; 134 sin origen (116 GHB, 15 Tempest y 3 Story).
 - La lista principal se actualizó el 2026-10-31 e incorpora a
   **Hector: Of Strength** (`Emblem`, versión `10.10`). Su fila llega sin
   `data-titles`; el generador usa el `data-sort-value` y los enlaces de la celda
   de juego (Blazing Blade + Engage) como respaldo.
+- Los 10 héroes de las versiones `10.11` y `11.0` posteriores al 2026-11-06 se
+  añadieron a mano desde sus páginas individuales de la wiki, porque la lista
+  principal todavía no los incluía: Fimbulvetr, Líf, Alvíg, Dimitri y Edelgard
+  (`10.11`); Veronica, Olympia, Sirocco, Mu y Buccar (`11.0`).
 - Versiones de héroe: `Versiones.xlsx`, hoja `feh_versions_final`, columnas
   `Heroe` y `Version`. La columna `URL` se ignora. El generador empareja por
   nombre de página y tolera tildes, mayúsculas y comillas duplicadas del Excel.
-  Resultado actual: **1.432/1.432 héroes con versión**, 117 versiones distintas
-  desde `1.0` hasta `10.11`.
+  Resultado actual: **1.442/1.442 héroes con versión**, 118 versiones distintas
+  desde `1.0` hasta `11.0`.
 - La etiqueta `Special Rate` se guarda como el booleano histórico `revival`:
   los héroes no seasonal hasta `8.7` inclusive y los seasonal hasta `7.1`
   inclusive quedan en `true`. Los demás quedan en `false`.
@@ -240,10 +244,10 @@ volver a intentar. No conviene ejecutar el generador en bucle.
 APK de debug generado en `app/build/outputs/apk/debug/app-debug.apk`.
 
 También se incluye una copia compilada lista para instalar en
-`dist/FEHCatalog-1.1-debug.apk`:
+`dist/FEHCatalog-1.2-debug.apk`:
 
 ```powershell
-adb install -r dist\FEHCatalog-1.1-debug.apk
+adb install -r dist\FEHCatalog-1.2-debug.apk
 ```
 
 ## Estructura
